@@ -3,7 +3,7 @@
 I'm an educator at heart, wherever I work. Technology only matters when
 it lifts people, and I like helping people go from curious to confident.
 
-I've spent 17 years in IT, from HP and Adobe to running technology for
+I've spent 20 years in IT, from HP and Adobe to running technology for
 schools, and I'm now learning to build with AI myself. Based in Adelaide,
 South Australia.
 
